@@ -1,0 +1,23 @@
+# =====================================================
+# إعدادات Netlify لموقع «فِكْر وتواصُل»
+# الموقع ثابت (Static) بالكامل: لا حاجة لأمر بناء
+# =====================================================
+
+[build]
+  publish = "."
+  command = ""
+
+# رؤوس أمان عامة
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# تخزين مؤقت طويل للملفات الثابتة
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fikr-wa-tawasul.netlify.app/sitemap.xml
