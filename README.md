@@ -97,7 +97,7 @@ git push -u origin main
 5. في إعدادات البناء اتركها كما هي (سيتعرف عليها Netlify من `netlify.toml`):
    - **Build command:** اتركه فارغاً
    - **Publish directory:** `.`
-6. اضغط **Deploy** — بعد دقيقة سيكون موقعك حياً على رابط مثل `https://fikr-wa-tawasul.netlify.app`.
+6. اضغط **Deploy** — بعد دقيقة سيكون موقعك حياً على رابط مثل `https://fikrwatawasul.com`.
 
 ### الخطوة ج — التحديث المستمر (أهم ميزة)
 
@@ -106,7 +106,7 @@ git push -u origin main
 ### الخطوة د — تخصيص اسم النطاق
 
 من **Site configuration → Change site name** غيّر الاسم إلى `fikr-wa-tawasul` ليصبح الرابط:
-`https://fikr-wa-tawasul.netlify.app`
+`https://fikrwatawasul.com`
 
 ولإضافة دومين خاص بك (مثل `.com`): **Domain management → Add a domain** واتبع الخطوات، وستفعل Netlify شهادة HTTPS مجاناً تلقائياً.
 
@@ -187,7 +187,7 @@ git push -u origin main
 
 عند تغيير اسم النطاق أو استخدام دومين خاص، عدّل الرابط في:
 
-- [ ] `sitemap.xml` — استبدل `https://fikr-wa-tawasul.netlify.app` برابطك الجديد (12 مكاناً)
+- [ ] `sitemap.xml` — استبدل `https://fikrwatawasul.com` برابطك الجديد (12 مكاناً)
 - [ ] `robots.txt` — سطر Sitemap الأخير
 - [ ] وسوم `og:url` و `canonical` في رؤوس الصفحات (اختياري لكنه مفيد لSEO)
 - [ ] البريد في التذييل وصفحة التواصل إن كان مختلفاً عن `hello@fikr-wa-tawasul.com`
