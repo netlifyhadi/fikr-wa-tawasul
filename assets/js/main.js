@@ -120,6 +120,7 @@
 
   /* ---------- الفيديوهات التجريبية ---------- */
   $$('.video-card').forEach(function (card) {
+    if (card.tagName === 'A') return; /* بطاقة حقيقية تفتح صفحة الفيديوهات */
     card.addEventListener('click', function () {
       window.fwtToast('هذا الفيديو ينشر قريباً — تابعنا على قناة اليوتيوب ليصلك كل جديد', 'i-youtube');
     });

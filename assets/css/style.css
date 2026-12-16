@@ -706,3 +706,26 @@ body.nav-open { overflow: hidden; }
   .cookie-banner { flex-direction: column; align-items: stretch; text-align: center; }
   .cookie-actions { justify-content: center; }
 }
+
+
+/* ---------- إصلاح الفائض الأفقي على الجوال (تحديث ديسمبر 2026) ----------
+   زخارف blob المطلقة تتجاوز حدود الشاشة الصغيرة وتدفع عرض الصفحة إلى ~742px.
+   «clip» يمنع التمرير الأفقي دون إنشاء حاوية تمرير، فيبقى الترويسة sticky سليمة. */
+html, body { overflow-x: clip; }
+
+/* ---------- الفيديو المميز + رأس «قادم قريبًا» (تحديث ديسمبر 2026) ---------- */
+.featured-video {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: var(--shadow-md); max-width: 880px; margin-inline: auto;
+}
+.featured-player { background: #171B14; }
+.featured-player video { display: block; width: 100%; height: auto; max-height: 500px; object-fit: contain; margin-inline: auto; }
+.featured-body { padding: 1.5rem 1.8rem 1.7rem; }
+.featured-body .post-meta { margin-bottom: .5rem; }
+.featured-title { font-family: var(--font-head); font-size: clamp(1.5rem, 3vw, 1.9rem); color: var(--text); margin: 0 0 .5rem; }
+.featured-excerpt { color: var(--text-soft); font-size: 1.02rem; line-height: 1.9; margin: 0; max-width: 660px; }
+
+.soon-head { text-align: center; margin: 0 0 2rem; }
+.soon-title { font-family: var(--font-head); font-size: clamp(1.6rem, 3.2vw, 2.1rem); color: var(--text); margin-bottom: .4rem; }
+.soon-sub { color: var(--text-soft); font-size: .98rem; max-width: 580px; margin-inline: auto; line-height: 1.9; }
